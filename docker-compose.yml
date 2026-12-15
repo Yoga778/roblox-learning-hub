@@ -11,7 +11,7 @@ services:
       NODE_ENV: production
       PORT: 8000
       DB_HOST: host.docker.internal
-      DB_PORT: 3307
+      DB_PORT: 3306
     ports:
       - "${APP_PORT:-8000}:8000"
     extra_hosts:
